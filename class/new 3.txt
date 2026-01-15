@@ -1,0 +1,52 @@
+/*
+Q1. Find Maximum Element in Array 
+● Class: ArrayMax 
+● Functions: 
+○ void inputArray(int arr[]) → take array input 
+○ int findMax(int arr[]) → display maximum element 
+○ int findMin(int arr[]) → display minimum element
+*/
+
+class ArrayMax
+{
+	void inputArray(int arr[] )
+	{
+		
+		int findMax(int arr[])
+		{
+			int max=0;
+			for(int i=0; i<arr.length; i++)
+			{
+				if(a[i]>max)
+				{
+					max=a[i];
+				}
+			}
+			System.out.printf("max element in array is %d\n", a[i]);
+		}
+		int findMin(int arr[])
+		{
+			int min=0;
+			for(int i=0; i<arr.length; i++)
+			{
+				if(a[i]<min)
+				{
+					min=a[i];
+				}
+			}
+			System.out.print("min element in array is %d\n", a[i]);
+		
+		}
+	}
+}
+public class AQ1
+{
+	public static void main(String [] x)
+	{
+		ArrayMax A1=new ArrayMax();
+		int arr[]={2,4,6,7,8);
+		A1.findMax(arr[]);
+		A2.findMin(arr[]);
+	}
+}
+		

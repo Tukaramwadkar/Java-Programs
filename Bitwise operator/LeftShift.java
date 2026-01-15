@@ -1,0 +1,9 @@
+public class BAOAPP
+{
+	public static void main(String [] x)
+	{
+		int a=4,b;
+		b=a<<2;
+		System.out.printf("B=%\n",b);
+	}
+}

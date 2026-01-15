@@ -1,0 +1,21 @@
+//11. Write a program to reverse a given number using recursion.
+
+public class Q11
+{
+	public static void main(String [] x)
+	{
+		int num=123;
+		int rev=0;
+		int digit=0;
+		reverseNum(num,rev);
+	}
+	static void reverseNum(int num, int digit,int rev)
+	{
+		if(num==0)
+		{
+			return;
+			System.out.println(rev+ " ");
+		}
+		reverseNum(num/10,num%10,rev*10+digit);
+	}
+}

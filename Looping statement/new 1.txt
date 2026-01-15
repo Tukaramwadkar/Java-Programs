@@ -1,0 +1,24 @@
+//power of number
+
+import java.util.*;
+public class PowerofNumber
+{
+	public static void mian(String [] x)
+	{
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter base number");
+		int base=sc.nextInt();
+			
+		System.out.println("Enter Exponent number");
+		int Exponent=sc.nextInt();
+		int i=1;
+		int result=1;
+
+		while(i<=Exponent)
+		{
+			result=result*base;
+			i++;
+		}
+		System.out.println("power of:" +base+ "is" +Exponent+ ":" +result);
+	}
+}
